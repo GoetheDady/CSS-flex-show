@@ -11,11 +11,11 @@ function CodeShow() {
   align-content: <%- boxCSS.alignContent %>;
 }
 .item:nth-child(<%- itemCSS.index %>) {
-  order: <%- itemCSS.defaultValue.order %>,
-  flex-grow: <%- itemCSS.defaultValue.flexGrow %>,
-  flex-shrink: <%- itemCSS.defaultValue.flexShrink %>,
-  flex-basis: <%- itemCSS.defaultValue.flexBasis %>,
-  align-self: <%- itemCSS.defaultValue.alignSelf %>,
+  order: <%- itemCSS.defaultValue.order %>;
+  flex-grow: <%- itemCSS.defaultValue.flexGrow %>;
+  flex-shrink: <%- itemCSS.defaultValue.flexShrink %>;
+  flex-basis: <%- itemCSS.defaultValue.flexBasis %>;
+  align-self: <%- itemCSS.defaultValue.alignSelf %>;
 }
     </pre>
   </script>`);
@@ -27,11 +27,24 @@ function CodeShow() {
     alignItems: 'stretch',
     alignContent: 'stretch',
   };
+  this.lastItemCSS = {
+    index: 'n',
+    defaultValue: {
+      order: 0,
+      flexGrow: 0,
+      flexShrink: 1,
+      flexBasis: 'auto',
+      alignSelf: 'auto',
+    },
+  };
   this.render();
 }
 
 CodeShow.prototype.render = function(itemCSS) {
-  var itemCSS = itemCSS || {};
+  if (itemCSS && itemCSS.defaultValue) {
+    this.lastItemCSS = itemCSS;
+  }
+  var itemCSS = this.lastItemCSS;
   var _this = this;
   var data = {
     boxCSS: {

@@ -4,13 +4,13 @@ function ItemCode () {
       <div class="item-code">
         .item:nth-child(<%- index %>) {<br />
           &nbsp;&nbsp;&nbsp;&nbsp;<label for="order">order:&nbsp;&nbsp;</label>
-          <input type="txt" name="order" id="order" value="<%- defaultValue.order %>"/><br>
+          <input type="text" name="order" id="order" value="<%- defaultValue.order %>"/><br>
           &nbsp;&nbsp;&nbsp;&nbsp;<label for="flexGrow">flex-grow:&nbsp;&nbsp;</label>
-          <input type="txt" name="flexGrow" id="flexGrow"  value="<%- defaultValue.flexGrow %>"/><br>
+          <input type="text" name="flexGrow" id="flexGrow"  value="<%- defaultValue.flexGrow %>"/><br>
           &nbsp;&nbsp;&nbsp;&nbsp;<label for="flexShrink">flex-shrink:&nbsp;&nbsp;</label>
-          <input type="txt" name="flexShrink" id="flexShrink"  value="<%- defaultValue.flexShrink %>"/><br>
+          <input type="text" name="flexShrink" id="flexShrink"  value="<%- defaultValue.flexShrink %>"/><br>
           &nbsp;&nbsp;&nbsp;&nbsp;<label for="flexBasis">flex-basis:&nbsp;&nbsp;</label>
-          <input type="txt" name="flexBasis" id="flexBasis"  value="<%- defaultValue.flexBasis %>"/><br>
+          <input type="text" name="flexBasis" id="flexBasis"  value="<%- defaultValue.flexBasis %>"/><br>
           &nbsp;&nbsp;&nbsp;&nbsp;<label for="alignSelf">align-self:&nbsp;&nbsp;</label>
           <select name="alignSelf" id="alignSelf">
             <option value="auto" <%- defaultValue.alignSelf === 'auto' ? 'selected' : '' %> >auto</option>
@@ -74,7 +74,7 @@ ItemCode.prototype.resetItemCSS = function () {
   var _this = this;
   if (_this.itemCSS.length !== 0) {
     _.times(_this.itemCSS.length, function (index) {
-      $(`.item[data-key$=${index + 1}]`).css(_this.itemCSS[index].defaultValue)
+      $('.item').eq(index).css(_this.itemCSS[index].defaultValue)
     })
   }
 }
