@@ -1,13 +1,17 @@
 # CSS-flex-show
 
-现在不管是移动端还是pc端，在开发中差不多都会用到flex来布局，但是刚接触flex的时候，属性感觉有点多，就算看了阮一峰大佬的[《Flex 布局教程：语法篇》](http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html)我感觉也并不能很好的理解，只是知道了一些属性，介绍了一些效果。
+CSS-flex-show 让你在浏览器里调整 CSS 弹性布局（Flexbox）属性，即时查看元素的排列和对齐效果。
 
-当时我只是为了自己可以手动更改，不用打开控制台，方便一下自己，慢慢就做出来了
-
-[赶紧来看看吧~](https://goethedady.github.io/CSS-flex-show/)
+[在线体验 CSS-flex-show](https://goethedady.github.io/CSS-flex-show/)
 
 ## 如何使用
+
+**快速上手：把横排切换成竖排。** 打开在线体验，点击两次「添加节点」，让预览中出现两个方块。再在 `flex-direction`（控制元素排列方向）的下拉菜单中，把 `row`（横排）改为 `column`（竖排），两个方块就会从并排变成上下排列。
+
 ![](./markdown/howToUse.png)
+
+想了解更多布局属性，可参考阮一峰的[《Flex 布局教程：语法篇》](http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html)。
+
 ## 技术
 
 个人认为，这个项目是基于面向对象编程的
