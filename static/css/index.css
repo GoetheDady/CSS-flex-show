@@ -8,4 +8,4 @@ pre:not(:empty) {overflow:auto;background:#24272e;border:1px solid #ccc;font-siz
 .right {background-color:#f0f2f3;padding-top:15px;overflow: scroll;height: 100%;}
 .right .btnWrapper {width:100%;background-color:#fff;box-shadow:0 8px 20px rgba(143,168,191,0.35);padding-top:10px;padding-bottom:10px;}
 .right .btnWrapper button {margin:0 10px;}
-.right .box .item {width:20%;height:150px;line-height:150px;text-align:center;margin:5px;background-color:#fff;color:#000;box-shadow:0 8px 20px rgba(143,168,191,0.35);cursor: pointer;}
+.right .box .item {width:20%;display:flex;align-items:center;justify-content:center;margin:5px;background-color:#fff;color:#000;box-shadow:0 8px 20px rgba(143,168,191,0.35);cursor: pointer;}

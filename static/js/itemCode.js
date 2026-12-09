@@ -46,11 +46,17 @@ ItemCode.prototype.render = function () {
   $('.left').append(_.template(this.html.html())(_this.data));
 }
 
+/**
+ * 保存新节点的初始样式，以随机行高决定自然高度，仍允许容器将其拉伸。
+ * @param {number} index 从 1 开始的节点序号。
+ * @returns {void}
+ */
 ItemCode.prototype.pushItem = function (index) {
   var data = {
     index: index,
     defaultValue: {
-      ...this.data.defaultValue
+      ...this.data.defaultValue,
+      lineHeight: _.random(60, 150) + 'px'
     }
   }
   this.itemCSS.push(data)
